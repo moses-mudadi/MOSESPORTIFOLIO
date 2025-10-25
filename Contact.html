@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Moses Mudadi</title>
+    <link rel="stylesheet" href="PORTIFOLIO.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header class="modern-header">
+        <nav class="nav-container">
+            <div class="logo">MOSES MUDADI'S PORTFOLIO</div>
+            <div class="nav-links">
+                <a href="PORTIFOLIO.html" class="nav-link">Home</a>
+                <a href="About me.html" class="nav-link">About me</a>
+                <a href="Gallary.html" class="nav-link">Gallery</a>
+                <a href="Contact.html" class="nav-link active">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="contact-wrapper">
+        <div class="contact-grid">
+            <!-- Left column: contact details and quick info -->
+            <section class="contact-info">
+                <h1 class="contact-title">Get in touch</h1>
+                <p class="contact-intro">I'd love to hear from you — whether it's feedback, a project idea, or a simple hello. Choose a method below or send a message using the form.</p>
+
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <strong>Email</strong>
+                        <a href="mailto:mosesmudadi8@gmail.com">mosesmudadi8@gmail.com</a>
+                        <a href="mailto:adaicircle@gmail.com">adaicircle@gmail.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <strong>Social</strong>
+                        <div class="contact-social">
+                            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                            <a href="https://twitter.com" target="_blank">Twitter</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <strong>Location</strong>
+                        <p>Dzaleka Refugee Camp, Dowa district, Malawi</p>
+                    </div>
+                    <div class="contact-card">
+                        <strong>Map</strong>
+                        <a href="https://maps.app.goo.gl/jWaUdfnikQ3FezGh9" target="_blank">Open in Google Maps</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right column: contact form -->
+            <aside class="contact-aside">
+                <div class="contact-form">
+                    <h2>Send a message</h2>
+                    <form id="contactForm" class="modern-form" novalidate>
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" name="fname" required class="modern-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" name="lname" required class="modern-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required class="modern-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required class="modern-input"></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Send Message</button>
+                        <div id="form-success" class="form-success" role="status" aria-live="polite" hidden>
+                            Thank you — your message has been sent. I'll get back to you soon.
+                        </div>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="End">
+        <div id="div"><a href="https://maps.app.goo.gl/jWaUdfnikQ3FezGh9">View location on map</a></div>
+    </footer>
+    
+    <script>
+        (function(){
+            const form = document.getElementById('contactForm');
+            const success = document.getElementById('form-success');
+
+            if (!form) return;
+
+            form.addEventListener('submit', function(e){
+                e.preventDefault();
+
+                // basic HTML5 validity check
+                if (!form.checkValidity()) {
+                    // let browser show its validation UI
+                    form.reportValidity();
+                    return;
+                }
+
+                // simulate sending (no network requests here)
+                success.hidden = false;
+                success.style.opacity = '1';
+
+                // clear form fields
+                form.reset();
+
+                // focus the first input for convenience
+                const first = form.querySelector('input, textarea');
+                if (first) first.focus();
+
+                // hide success after 5 seconds
+                setTimeout(() => {
+                    success.style.opacity = '';
+                    success.hidden = true;
+                }, 5000);
+            });
+        })();
+    </script>
+</body>
+</html>
+
+
+
+
+</body>
+</html>

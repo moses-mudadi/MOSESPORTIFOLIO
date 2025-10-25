@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A collection of photos showcasing our work and achievements">
+    <title>Gallery — MOSES Portfolio</title>
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="Gallary.css">
+    <link rel="stylesheet" href="social-styles.css">
+    <link rel="stylesheet" href="footer-styles.css">
+    <!-- Minimal inline styles for lightbox -->
+    <style>
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 1000;
+        }
+        .lightbox.active { display: flex; justify-content: center; align-items: center; }
+        .lightbox img { max-height: 90vh; max-width: 90vw; }
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="PORTIFOLIO.html">Home</a>
+            <a href="About me.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </nav>
+    
+    <div class="gallery-header">
+        <h1 class="gallery-title">Welcome to ADAI's Gallery</h1>
+        <p class="gallery-subtitle">Exploring Technology and Innovation</p>
+        <div class="logo-container">
+            <img id="EM" src="GALLARY/KOKO.png" alt="ADAI Logo" class="gallery-logo">
+        </div>
+    </div>
+    <main class="gallery-container">
+        <div class="gallery-grid">
+            <figure class="gallery-item" tabindex="0" onclick="openLightbox(this)">
+                <img src="GALLARY/image.jpg" alt="ADAI Activity" loading="lazy">
+                <figcaption>Learning Together</figcaption>
+            </figure>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1193.jpg" alt="ADAI Project" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Innovation</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1195.jpg" alt="ADAI Workshop" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Collaboration</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1196.jpg" alt="ADAI Training" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Development</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1198.jpg" alt="ADAI Event" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Community</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1200.jpg" alt="ADAI Learning" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Growth</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1201.jpg" alt="ADAI Project" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Technology</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1202.jpg" alt="ADAI Workshop" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Education</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1203.jpg" alt="ADAI Learning" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Creativity</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1207.jpg" alt="ADAI Innovation" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Discovery</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1209.jpg" alt="ADAI Team" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Teamwork</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1211.jpg" alt="ADAI Progress" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Progress</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1225.jpg" alt="ADAI Development" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Development</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1226.jpg" alt="ADAI Skills" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Skills</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1227.jpg" alt="ADAI Learning" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Learning</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1232.jpg" alt="ADAI Innovation" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Innovation</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1233.jpg" alt="ADAI Progress" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Progress</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1234.jpg" alt="ADAI Growth" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Growth</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1237.jpg" alt="ADAI Development" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Development</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1235.jpg" alt="ADAI Learning" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Learning</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1236.jpg" alt="ADAI Success" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Success</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1238.jpg" alt="ADAI Achievement" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Achievement</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1239.jpg" alt="ADAI Experience" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Experience</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1240.jpg" alt="ADAI Skills" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Skills</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1241.jpg" alt="ADAI Technology" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Technology</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1242.jpg" alt="ADAI Inspiration" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Inspiration</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1243.jpg" alt="ADAI Future" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Future</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1244.jpg" alt="ADAI Vision" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Vision</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1245.jpg" alt="ADAI Excellence" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Excellence</h3>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="GALLARY/IMG_1246.jpg" alt="ADAI Dreams" loading="lazy">
+                <div class="gallery-overlay">
+                    <h3>Dreams</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img src="" alt="" id="lightbox-image">
+    </div>
+
+    <footer class="gallery-footer">
+        <div class="footer-content">
+            <h2>Thank You for Visiting Our Gallery</h2>
+            <p>Explore more of our work and journey in technology</p>
+            <div class="footer-links">
+                <a href="PORTIFOLIO.html" class="footer-link">Home</a>
+                <a href="About me.html" class="footer-link">About</a>
+                <a href="Contact.html" class="footer-link">Contact</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 MOSES Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lightbox functionality
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-image');
+
+        function openLightbox(element) {
+            const img = element.querySelector('img');
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+            lightboxImg.src = '';
+        }
+
+        // Close lightbox when clicking outside the image
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
